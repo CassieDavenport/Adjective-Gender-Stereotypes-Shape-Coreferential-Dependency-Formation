@@ -17,7 +17,7 @@ This study investigates how gender stereotypes associated with adjectives influe
 ### Experiment 2
 
 - `analysis/`: R script for data processing and statistical analyses.
-- `data/`: Experiment 2 data.
+- `data/`: Experiment 2 data, split into two CSV files (Exp2Results_part1.csv and Exp2Results_part2.csv) due to GitHub's file size restrictions. The two files constitute a single dataset. The R script combines these files prior to analysis.
 - `materials/`: Experiment 2 stimuli.
 - `plots/`: Mean raw reading times for critical reflexive region (one collapsing adjective type and one comparing aesthetic vs behavioral adjectives) and for the full sentence for each structure type.
 
